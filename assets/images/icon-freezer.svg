@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Frozen foods icon">
+  <circle cx="36" cy="36" r="30" fill="#e3f3f2"/>
+  <path d="M36 18v18M36 36l10-6M36 36l10 6M36 36v18M36 36l-10 6M36 36l-10-6" stroke="#0f4f43" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M36 18l-3 4m3-4 3 4M46 30l-5 .6 2-4.2M46 42l-5-.6 2 4.2M36 54l-3-4m3 4 3-4M26 42l5-.6-2 4.2M26 30l5 .6-2-4.2" stroke="#0f4f43" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="42" width="10" height="10" rx="2" fill="#bfe5ea" stroke="#16715f" stroke-width="2"/>
+  <path d="M47 45h4M49 43v4" stroke="#16715f" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

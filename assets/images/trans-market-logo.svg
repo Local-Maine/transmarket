@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 122" role="img" aria-label="Tran's Market Produce and Grocery">
+  <g transform="translate(8,15)">
+    <circle cx="43" cy="43" r="39" fill="#eef7f2" stroke="#0f5c4d" stroke-width="3"/>
+    <path d="M43 65c-4-21 4-36 24-45-1 24-8 39-24 45Z" fill="#0f5c4d"/>
+    <path d="M40 67c1-18-7-29-23-35 1 19 8 31 23 35Z" fill="#e08a3b"/>
+    <path d="M43 67V30" fill="none" stroke="#f8f4e8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="105" y="57" fill="#0d4a3e" font-family="Kunstler Script, 'Brush Script MT', 'Lucida Handwriting', cursive" font-size="66" font-weight="400" letter-spacing="0.4">Tran's Market</text>
+  <text x="109" y="91" fill="#d28b24" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4.1">PRODUCE + GROCERY</text>
+</svg>
